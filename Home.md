@@ -1,6 +1,6 @@
 ### The architecture document is presented here:
 
-*  Logical view
-*  Process view
-*  Physical view
+*  [Logical view](https://github.com/luckansone/FoodInfoAnalysis/wiki/Logical-View)
+*  [Process view](https://github.com/luckansone/FoodInfoAnalysis/wiki/Process-View)
+*  [Physical view](https://github.com/luckansone/FoodInfoAnalysis/wiki/Physical-View)
 *  [Architecture](https://github.com/luckansone/FoodInfoAnalysis/wiki/Architecture)
