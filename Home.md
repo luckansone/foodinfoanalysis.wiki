@@ -3,4 +3,4 @@
 *  Logical view
 *  Process view
 *  Physical view
-*  Architecture
+*  [Architecture](https://github.com/luckansone/FoodInfoAnalysis/wiki/Architecture)
