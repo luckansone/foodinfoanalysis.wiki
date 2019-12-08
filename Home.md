@@ -2,6 +2,5 @@
 
 *  Logical view
 *  Process view
-*  Development view
 *  Physical view
-*  Case view
+*  Architecture
